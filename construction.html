@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ตัวอย่างผลงานก่อสร้างหน้างานจริง MP HOUSE">
+  <meta name="theme-color" content="#0b1730">
+  <title>ผลงานก่อสร้างหน้างานจริง | MP HOUSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root { --navy:#0b1730; --navy2:#10264d; --sky:#8fc5ff; --white:#f7f9fc; --muted:#b9c4d5; --line:rgba(255,255,255,.12); --panel:rgba(19,43,82,.72); }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Kanit",sans-serif; color:var(--white); background:radial-gradient(circle at 50% -15%,#1c3b70 0,var(--navy) 48%,#070d19 100%); line-height:1.7; }
+    a { color:inherit; text-decoration:none; }
+    .header { padding:16px 5%; display:flex; align-items:center; justify-content:space-between; gap:18px; background:rgba(7,17,36,.9); border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:center; gap:12px; font-size:23px; font-weight:600; letter-spacing:2px; }
+    .brand img { width:58px; height:58px; object-fit:contain; }
+    .tag { display:block; color:var(--sky); font-size:11px; letter-spacing:1.4px; line-height:1.3; }
+    .back { color:var(--sky); border:1px solid rgba(143,197,255,.35); padding:9px 16px; border-radius:999px; font-size:14px; }
+    main { max-width:1180px; margin:auto; padding:65px 5% 85px; }
+    .eyebrow { color:var(--sky); letter-spacing:2px; font-size:13px; font-weight:500; text-align:center; }
+    h1 { text-align:center; font-size:clamp(30px,4vw,44px); margin:8px 0 10px; }
+    .intro { color:var(--muted); text-align:center; max-width:720px; margin:0 auto 38px; }
+    .notice { border:1px solid rgba(143,197,255,.22); background:rgba(19,43,82,.48); border-radius:14px; padding:15px 18px; color:#dbe8f8; margin:0 0 28px; font-size:14px; }
+    .gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+    .work { overflow:hidden; border:1px solid var(--line); border-radius:18px; background:var(--panel); }
+    .photo { height:280px; background:linear-gradient(135deg,#254b7e,#0b1730); display:grid; place-items:center; overflow:hidden; }
+    .photo img { width:100%; height:100%; object-fit:cover; }
+    .placeholder { text-align:center; color:#d2e2f7; padding:24px; }
+    .placeholder i { font-size:36px; display:block; margin-bottom:10px; color:var(--sky); }
+    .details { padding:18px 21px 21px; }
+    .details h2 { margin:0 0 5px; font-size:20px; }
+    .details p { color:var(--muted); margin:0; font-size:14px; }
+    .footer-note { text-align:center; color:var(--muted); margin-top:38px; font-size:14px; }
+    @media(max-width:700px) { .gallery { grid-template-columns:1fr; } .photo { height:230px; } .brand img { width:48px;height:48px; } .back { font-size:12px;padding:8px 12px; } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html#home">
+      <img src="images/logo.png" alt="โลโก้ MP HOUSE" onerror="this.style.display='none'">
+      <span>MP HOUSE<span class="tag">DESIGN · BUILD · CARE</span></span>
+    </a>
+    <a class="back" href="index.html#services"><i class="fa-solid fa-arrow-left"></i> กลับหน้าเว็บไซต์</a>
+  </header>
+  <main>
+    <div class="eyebrow">CONSTRUCTION PORTFOLIO</div>
+    <h1>ผลงานก่อสร้างหน้างานจริง</h1>
+    <p class="intro">รวมภาพการทำงานจริงของ MP HOUSE ตั้งแต่เริ่มหน้างาน ระหว่างก่อสร้าง </p>
+    <div class="notice"><i class="fa-solid fa-circle-info"></i> เพิ่มรูปหน้างานจริงได้โดยนำภาพไปใส่ในโฟลเดอร์ <strong>images</strong> แล้วตั้งชื่อไฟล์ตามที่ระบุใต้แต่ละช่อง จากนั้นแก้ชื่อผลงานและคำอธิบายได้ในไฟล์ construction.html</div>
+    <section class="gallery">
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-01.jpg" alt="ภาพเริ่มต้นงานก่อสร้าง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-01.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>เริ่มต้นงานก่อสร้าง</h2><p>ภาพเตรียมพื้นที่และเริ่มดำเนินงาน</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-02.jpg" alt="ภาพระหว่างดำเนินงานก่อสร้าง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-02.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>ระหว่างดำเนินงาน</h2><p>ภาพขั้นตอนการก่อสร้างหน้างาน</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-03.jpg" alt="ภาพรายละเอียดงานก่อสร้าง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-03.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>รายละเอียดงาน</h2><p>ภาพแสดงรายละเอียดและคุณภาพงาน</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-04.jpg" alt="ภาพระหว่างดำเนินงานก่อสร้าง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-04.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>งานก่อสร้าง</h2><p>ภาพการทำงานจริงในพื้นที่ก่อสร้าง</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-05.jpg" alt="ภาพงานโครงสร้าง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-05.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>งานโครงสร้าง</h2><p>ภาพขั้นตอนงานโครงสร้าง</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-06.jpg" alt="ภาพงานผนัง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-06.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>งานผนัง</h2><p>ภาพงานก่ออิฐและผนัง</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-07.jpg" alt="ภาพงานหลังคา" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-07.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>งานหลังคา</h2><p>ภาพขั้นตอนงานหลังคา</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-08.jpg" alt="ภาพงานระบบ" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-08.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>งานระบบ</h2><p>ภาพการติดตั้งงานระบบภายในบ้าน</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-09.jpg" alt="ภาพงานตกแต่ง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-09.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>งานตกแต่ง</h2><p>ภาพงานฉาบและตกแต่ง</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-10.jpg" alt="ภาพงานเก็บรายละเอียด" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-10.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>งานเก็บรายละเอียด</h2><p>ภาพงานพื้น สี และวัสดุตกแต่ง</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-11.jpg" alt="ผลงานก่อสร้างหน้างานจริง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-11.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>ผลงานหน้างาน</h2><p>ภาพผลงานก่อสร้างของ MP HOUSE</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-12.jpg" alt="ผลงานก่อสร้าง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-12.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>ผลงานก่อสร้าง</h2><p>ภาพผลงานก่อสร้างเพิ่มเติมของ MP HOUSE</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-13.jpg" alt="ผลงานก่อสร้าง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-13.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>ผลงานก่อสร้าง</h2><p>ภาพผลงานก่อสร้างเพิ่มเติมของ MP HOUSE</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-14.jpg" alt="ผลงานก่อสร้าง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-14.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>ผลงานก่อสร้าง</h2><p>ภาพผลงานก่อสร้างเพิ่มเติมของ MP HOUSE</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-15.jpg" alt="งานเก็บความเรียบร้อย" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-15.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>งานเก็บความเรียบร้อย</h2><p>ภาพตรวจสอบและเก็บรายละเอียดงาน</p></div>
+      </article>
+      <article class="work">
+        <div class="photo">
+          <img src="images/site-16.jpg" alt="ผลงานก่อสร้าง" loading="lazy"
+               onerror="this.parentElement.innerHTML='<div class=&quot;placeholder&quot;><i class=&quot;fa-solid fa-camera&quot;></i>ไม่พบไฟล์ภาพ<br><small>images/site-16.jpg</small></div>'">
+        </div>
+        <div class="details"><h2>ผลงานก่อสร้าง</h2><p>ภาพผลงานก่อสร้างเพิ่มเติมของ MP HOUSE</p></div>
+      </article>
+    </section>
+    <p class="footer-note">สนใจสร้างบ้านหรือสอบถามรายละเอียดเพิ่มเติม <a href="https://line.me/R/ti/p/@367jmgab" target="_blank" rel="noopener noreferrer" style="color:var(--sky)">ติดต่อ MP HOUSE ทาง LINE</a></p>
+  </main>
+</body>
+</html>
