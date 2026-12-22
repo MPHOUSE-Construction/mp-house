@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MP HOUSE รับเหมาก่อสร้างครบวงจร ออกแบบ ก่อสร้าง และรีโนเวท ในจังหวัดนครราชสีมา">
+  <meta name="theme-color" content="#0b1730">
+  <title>MP HOUSE | ออกแบบ ก่อสร้าง ซ่อมบำรุง</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --navy: #0b1730;
+      --navy-2: #10264d;
+      --blue: #3979d8;
+      --sky: #8fc5ff;
+      --white: #f7f9fc;
+      --muted: #b9c4d5;
+      --line: rgba(255,255,255,.12);
+      --panel: rgba(19,43,82,.72);
+      --gold: #d9b879;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0;
+      font-family: "Kanit", sans-serif;
+      color: var(--white);
+      background: radial-gradient(circle at 50% -15%, #1c3b70 0, var(--navy) 48%, #070d19 100%);
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 24px; padding: 10px max(5%, calc((100% - 1180px)/2));
+      background: rgba(7,17,36,.88); border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(16px);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 190px; }
+    .brand img { width: 80px; height: 80px; object-fit: contain; }
+    .brand-name { font-size: 23px; font-weight: 600; letter-spacing: 2px; line-height: 1.1; }
+    .brand-tag { color: var(--sky); font-size: 11px; letter-spacing: 1.4px; }
+    nav { display: flex; align-items: center; gap: 28px; }
+    nav a { color: #e7edf7; font-size: 15px; transition: color .2s; }
+    nav a:hover, nav a:focus { color: var(--sky); }
+    .nav-cta, .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      border-radius: 999px; padding: 11px 22px; font-weight: 500;
+      background: linear-gradient(135deg, #4d91ec, #2458a8);
+      box-shadow: 0 9px 25px rgba(36,88,168,.25); transition: transform .2s, filter .2s;
+    }
+    .nav-cta:hover, .btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
+    .menu-toggle { display: none; background: none; border: 0; color: white; font-size: 24px; cursor: pointer; }
+    .hero {
+      min-height: 590px; display: flex; align-items: center; position: relative; overflow: hidden;
+      padding: 90px max(7%, calc((100% - 1120px)/2));
+      background:
+        linear-gradient(90deg, rgba(5,13,28,.96) 0%, rgba(8,24,49,.82) 48%, rgba(8,24,49,.35) 100%),
+        url("images/ออฟฟิศ.png") center/cover no-repeat,
+        linear-gradient(135deg, #17396d, #091326);
+    }
+    .hero::after {
+      content: ""; position: absolute; width: 480px; height: 480px; border-radius: 50%;
+      border: 1px solid rgba(143,197,255,.18); right: -100px; bottom: -260px;
+      box-shadow: 0 0 0 45px rgba(143,197,255,.035), 0 0 0 95px rgba(143,197,255,.025);
+    }
+    .hero-content { position: relative; z-index: 1; max-width: 690px; }
+    .eyebrow { color: var(--sky); letter-spacing: 3px; font-size: 13px; font-weight: 500; }
+    .hero h1 { font-size: clamp(36px, 5vw, 62px); line-height: 1.22; margin: 15px 0; font-weight: 600; }
+    .hero h1 span { color: var(--sky); }
+    .hero p { color: #d2dbea; font-size: 18px; max-width: 570px; margin: 0 0 30px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-outline { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.3); box-shadow: none; }
+    .trust-line { margin-top: 38px; color: #aebbd0; font-size: 13px; }
+    .trust-line i { color: var(--gold); margin-right: 8px; }
+    section { padding: 82px 5%; }
+    .section-inner { max-width: 1180px; margin: auto; }
+    .section-heading { text-align: center; max-width: 700px; margin: 0 auto 42px; }
+    .section-heading .eyebrow { letter-spacing: 2px; }
+    h2 { font-size: clamp(28px, 3vw, 39px); line-height: 1.3; margin: 9px 0 12px; }
+    .section-heading p { color: var(--muted); margin: 0; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .service-card {
+      padding: 32px 28px; border: 1px solid var(--line); border-radius: 18px;
+      background: linear-gradient(145deg, rgba(26,57,103,.78), rgba(12,27,53,.8));
+      box-shadow: 0 15px 40px rgba(0,0,0,.18); transition: transform .25s, border-color .25s;
+    }
+    .service-card:hover { transform: translateY(-8px); border-color: rgba(143,197,255,.55); }
+    .service-link { display: block; color: inherit; text-decoration: none; cursor: pointer; }
+    .service-link h3 { display: flex; align-items: center; gap: 9px; }
+    .service-arrow { font-size: 12px; color: var(--sky); opacity: .8; }
+    .service-more { display: inline-block; margin-top: 18px; color: var(--sky); font-size: 14px; font-weight: 500; }
+
+    .service-icon {
+      width: 58px; height: 58px; display: grid; place-items: center; border-radius: 16px;
+      color: var(--sky); font-size: 24px; background: rgba(73,139,222,.16); margin-bottom: 20px;
+    }
+    .service-card h3 { font-size: 21px; margin: 0 0 9px; }
+    .service-card p { color: var(--muted); font-size: 15px; margin: 0; }
+    .about { background: linear-gradient(180deg, rgba(16,38,77,.42), rgba(8,18,36,.35)); }
+    .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: center; }
+    .about-art {
+      min-height: 360px; border-radius: 22px; border: 1px solid var(--line);
+      background: linear-gradient(145deg, rgba(55,112,190,.35), rgba(8,19,39,.75)),
+        url("images/ออฟฟิศ.png") center/cover no-repeat;
+      display: flex; align-items: end; padding: 28px; box-shadow: 0 25px 60px rgba(0,0,0,.28);
+    }
+    .about-art strong { font-size: 25px; max-width: 260px; line-height: 1.35; }
+    .about-copy p { color: var(--muted); }
+    .feature-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 25px; }
+    .feature-list span { color: #e8eff9; font-size: 15px; }
+    .feature-list i { color: var(--sky); margin-right: 8px; }
+    .portfolio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .project-card { overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); }
+    .project-image {
+      height: 290px; display: grid; place-items: center; overflow: hidden;
+      background: linear-gradient(135deg, #254b7e, #0b1730);
+    }
+    .project-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+    .project-card:hover .project-image img { transform: scale(1.04); }
+    .project-image img:not([src]), .project-image img[src=""] { display: none; }
+    .project-info { padding: 20px 23px; }
+    .project-info h3 { margin: 0 0 5px; font-size: 20px; }
+    .project-info p { margin: 0; color: var(--muted); font-size: 14px; }
+    .cta-band {
+      margin-top: 55px; border: 1px solid rgba(143,197,255,.2); border-radius: 22px;
+      padding: 34px 38px; display: flex; align-items: center; justify-content: space-between; gap: 25px;
+      background: linear-gradient(110deg, rgba(37,83,145,.65), rgba(14,31,59,.8));
+    }
+    .cta-band h3 { font-size: 24px; margin: 0 0 5px; }
+    .cta-band p { color: var(--muted); margin: 0; }
+    .contact-section { background: rgba(4,11,23,.45); }
+    .contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .contact-card {
+      padding: 25px 18px; border-radius: 16px; border: 1px solid var(--line);
+      background: rgba(19,43,82,.55); text-align: center;
+    }
+    .contact-card i { color: var(--sky); font-size: 25px; margin-bottom: 12px; }
+    .contact-card h3 { margin: 0 0 5px; font-size: 17px; }
+    .contact-card p { color: var(--muted); margin: 0; font-size: 14px; overflow-wrap: anywhere; }
+    .contact-card a:hover { color: var(--sky); }
+    footer { padding: 25px 5%; text-align: center; color: #9eacc1; font-size: 13px; border-top: 1px solid var(--line); }
+    .footer-brand { color: white; font-size: 18px; letter-spacing: 2px; font-weight: 600; }
+    @media (max-width: 850px) {
+      .site-header { padding: 10px 5%; }
+      .menu-toggle { display: block; }
+      nav {
+        display: none; position: absolute; top: 79px; left: 0; right: 0; padding: 18px 5% 24px;
+        flex-direction: column; align-items: stretch; gap: 16px; background: rgba(7,17,36,.98);
+        border-bottom: 1px solid var(--line);
+      }
+      nav.open { display: flex; }
+      nav a { padding: 5px 0; }
+      .nav-cta { text-align: center; }
+      .hero { min-height: 530px; padding: 75px 7%; background-position: 60% center; }
+      .about-grid { grid-template-columns: 1fr; gap: 32px; }
+      .about-art { min-height: 280px; }
+      .contact-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .brand img { width: 64px; height: 64px; }
+      .brand-name { font-size: 20px; }
+      .hero { min-height: 500px; padding: 65px 6%; }
+      .hero p { font-size: 16px; }
+      section { padding: 64px 6%; }
+      .services-grid, .portfolio-grid { grid-template-columns: 1fr; }
+      .service-card { padding: 27px 24px; }
+      .project-image { height: 230px; }
+      .feature-list { grid-template-columns: 1fr; }
+      .cta-band { padding: 27px 23px; flex-direction: column; align-items: flex-start; }
+      .contact-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .contact-card { padding: 20px 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MP HOUSE หน้าแรก">
+      <img src="images/logo.png" alt="โลโก้ MP HOUSE" onerror="this.style.display='none'">
+      <span><span class="brand-name">MP HOUSE</span><br><span class="brand-tag">DESIGN · BUILD · CARE</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav id="mainNav" aria-label="เมนูหลัก">
+      <a href="#home">หน้าแรก</a>
+      <a href="#services">บริการ</a>
+      <a href="#about">เกี่ยวกับเรา</a>
+      <a href="#portfolio">ผลงาน</a>
+      <a href="#contact">ติดต่อ</a>
+      <a class="nav-cta" href="tel:0832359165"><i class="fa-solid fa-phone"></i> ปรึกษาเรา</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">MP HOUSE · NAKHON RATCHASIMA</div>
+        <h1>สร้างบ้านในฝัน<br><span>ให้เป็นจริง</span></h1>
+        <p>รับเหมาก่อสร้างครบวงจร ดูแลตั้งแต่งานออกแบบ ก่อสร้าง ไปจนถึงงานรีโนเวทปรับปรุง ใส่ใจทุกรายละเอียดของบ้านคุณ</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:0832359165"><i class="fa-solid fa-phone"></i> ติดต่อสอบถาม</a>
+          <a class="btn btn-outline" href="#portfolio">ชมผลงานของเรา <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="trust-line"><i class="fa-solid fa-location-dot"></i> ให้บริการในจังหวัดนครราชสีมาและพื้นที่ใกล้เคียง</div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div class="eyebrow">OUR SERVICES</div>
+          <h2>บริการของเรา</h2>
+          <p>ครบทุกเรื่องบ้าน ตั้งแต่แนวคิดแรกจนถึงวันที่ได้ส่งมอบบ้าน</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+            <h3>งานออกแบบ</h3>
+            <p>ออกแบบบ้านให้เหมาะกับความต้องการ ไลฟ์สไตล์ และงบประมาณของคุณ</p>
+          </article>
+          <a class="service-card service-link" href="construction.html" aria-label="ดูตัวอย่างผลงานงานก่อสร้างหน้างานจริง">
+            <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+            <h3>งานก่อสร้าง <i class="fa-solid fa-arrow-up-right-from-square service-arrow"></i></h3>
+            <p>รับเหมาก่อสร้างบ้านและอาคาร วางแผนงานและใส่ใจคุณภาพในทุกขั้นตอน</p>
+            <span class="service-more">ดูผลงานหน้างานจริง →</span>
+          </a>
+          <article class="service-card">
+            <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3>งานรีโนเวท</h3>
+            <p>ดูแลงานรีโนเวทปรับปรุงและซ่อมแซม เพื่อให้บ้านกลับมาพร้อมใช้งานและน่าอยู่</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-inner about-grid">
+        <div class="about-art"><strong>ใส่ใจทุกรายละเอียด<br>เพื่อบ้านที่ใช่สำหรับคุณ</strong></div>
+        <div class="about-copy">
+          <div class="eyebrow">ABOUT MP HOUSE</div>
+          <h2>บ้านที่ดี เริ่มต้นจากความเข้าใจ</h2>
+          <p>MP HOUSE ให้บริการด้านงานออกแบบ ก่อสร้าง โดยมุ่งเน้นการทำงานที่ตอบโจทย์ความต้องการของลูกค้า พร้อมดูแลรายละเอียดของงานอย่างตั้งใจ</p>
+          <div class="feature-list">
+            <span><i class="fa-solid fa-check-circle"></i> ออกแบบตามความต้องการ</span>
+            <span><i class="fa-solid fa-check-circle"></i> วางแผนตามงบประมาณ</span>
+            <span><i class="fa-solid fa-check-circle"></i> ดูแลทุกขั้นตอน</span>
+            <span><i class="fa-solid fa-check-circle"></i> ให้คำปรึกษาก่อนเริ่มงาน</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div class="eyebrow">SELECTED WORKS</div>
+          <h2>ผลงานของเรา</h2>
+          <p>ตัวอย่างรูปแบบบ้านและงานออกแบบจาก MP HOUSE</p>
+        </div>
+        <div class="portfolio-grid">
+          <!-- ผลงานเดิม: บ้านโมเดิร์น -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="images/บ้านโมเดิร์น2.png" alt="ตัวอย่างบ้านสไตล์โมเดิร์น"
+                   onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=&quot;text-align:center;color:#c8d8ed;padding:25px&quot;><i class=&quot;fa-solid fa-house fa-3x&quot;></i><p>เพิ่มภาพผลงานบ้านโมเดิร์น</p></div>'">
+            </div>
+            <div class="project-info">
+              <h3>บ้านโมเดิร์น</h3>
+              <p>ดีไซน์ร่วมสมัย เรียบง่ายและโดดเด่น</p>
+            </div>
+          </article>
+
+          <!-- ผลงานเดิม: บ้านทรงจั่ว -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="images/ทรงจั่ว2.png" alt="ตัวอย่างบ้านทรงจั่วมินิมอล"
+                   onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=&quot;text-align:center;color:#c8d8ed;padding:25px&quot;><i class=&quot;fa-solid fa-house-chimney fa-3x&quot;></i><p>เพิ่มภาพผลงานบ้านทรงจั่ว</p></div>'">
+            </div>
+            <div class="project-info">
+              <h3>บ้านทรงจั่ว มินิมอล</h3>
+              <p>อบอุ่น โปร่งสบาย และลงตัวกับการอยู่อาศัย</p>
+            </div>
+          </article>
+
+          <!-- ทรงโมเดิร์น (Modern Style) หลังคาทรงปั้นหยา: วางรูปชื่อ modern-01.jpg ในโฟลเดอร์ images -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="images/modern-01.jpg" alt="ผลงานบ้าน MP HOUSE"
+                   onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=&quot;text-align:center;color:#c8d8ed;padding:25px&quot;><i class=&quot;fa-solid fa-house fa-3x&quot;></i><p>เพิ่มรูป modern-01.jpg ในโฟลเดอร์ images</p></div>'">
+            </div>
+            <div class="project-info">
+              <h3>ทรงโมเดิร์น (Modern Style) หลังคาทรงปั้นหยา</h3>
+              <p>หลังคาทรงปั้นหยา เน้นเส้นสายเหลี่ยมเรียบ
+โทนขาว เทา ดำ มีโรงจอดรถและเฉลียงหน้าบ้าน</p>
+            </div>
+          </article>
+
+          <!-- ผลงานใหม่ 2: วางรูปชื่อ modern-02.jpg ในโฟลเดอร์ images -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="images/modern-02.jpg" alt="ผลงานบ้าน MP HOUSE"
+                   onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=&quot;text-align:center;color:#c8d8ed;padding:25px&quot;><i class=&quot;fa-solid fa-house fa-3x&quot;></i><p>เพิ่มรูป modern-02.jpg ในโฟลเดอร์ images</p></div>'">
+            </div>
+            <div class="project-info">
+              <h3>โมเดิร์นร่วมสมัย (Modern Contemporary)
+</h3>
+              <p>รูปทรงเรียบหรู เน้นช่องกระจกบานใหญ่ มีพื้นที่สวนและลานหน้าบ้าน ก่อสร้างโดย MP HOUSE</p>
+            </div>
+          </article>
+        </div>
+        <div class="cta-band">
+          <div><h3>กำลังมองหาทีมสร้างบ้านอยู่ใช่ไหม?</h3><p>พูดคุยแนวคิดและปรึกษาเบื้องต้นกับ MP HOUSE ได้เลย</p></div>
+          <a class="btn" href="https://line.me/R/ti/p/@367jmgab" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-line"></i> เริ่มต้นพูดคุยทาง LINE</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div class="eyebrow">CONTACT US</div>
+          <h2>ติดต่อ MP HOUSE</h2>
+          <p>สอบถามรายละเอียดบริการ หรือนัดหมายเพื่อพูดคุยเกี่ยวกับงานของคุณ</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card"><i class="fa-solid fa-phone"></i><h3>โทรศัพท์</h3><p><a href="tel:0832359165">083-235-9165</a></p></div>
+          <div class="contact-card"><i class="fa-brands fa-line"></i><h3>LINE</h3><p><a href="https://line.me/R/ti/p/@367jmgab" target="_blank" rel="noopener noreferrer">เพิ่มเพื่อน LINE: @367jmgab</a></p></div>
+          <div class="contact-card"><i class="fa-brands fa-facebook-f"></i><h3>Facebook</h3><p>MP HOUSE</p></div>
+          <div class="contact-card"><i class="fa-solid fa-location-dot"></i><h3>พื้นที่ให้บริการ</h3><p>นครราชสีมา ประเทศไทย</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">MP HOUSE</div>
+    <div>ออกแบบ · ก่อสร้าง · รีโนเวท</div>
+    <div>© <span id="year"></span> MP HOUSE. All rights reserved.</div>
+  </footer>
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.innerHTML = isOpen ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+    });
+    mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
